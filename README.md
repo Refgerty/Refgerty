@@ -16,12 +16,13 @@ Measures and fixes the two things a caller hears in a voice agent: slow first au
 between chunks.
 
 **Contributions to other projects**
-- [Taskdesk](https://github.com/taskdeskdev/taskdesk/pull/3164): the microphone stayed on if you
-  cancelled dictation while it opened. Fix merged.
+- [Dreamshift, formerly Taskdesk](https://github.com/dreamshiftdev/dreamshift/pull/3164): the
+  microphone stayed on if you cancelled dictation while it opened. Fix merged.
 - [Fly.io docs](https://github.com/superfly/docs/pull/2756): what an update does to a stopped
   Machine, measured on real Machines. In review.
-- [Langfuse](https://github.com/langfuse/langfuse/issues/22441): voice calls through LiveKit were
-  priced too high. Bug report with a reproduction; fix offered.
+- [Langfuse](https://github.com/langfuse/langfuse/pull/22622): voice calls through LiveKit were
+  priced too high. [Bug report](https://github.com/langfuse/langfuse/issues/22441) with a
+  reproduction, fix in review.
 - [KugelAudio curb.js](https://github.com/Kugelaudio/curb.js/pull/352): the speech detector got
   seconds instead of milliseconds. In review.
 
