@@ -2,7 +2,7 @@
 
 I run speech models and AI agents in production, and I build the checks around them.
 
-**[german-call-trainer](https://github.com/Refgerty/german-call-trainer)** · [listen to a call](https://refgerty.github.io/german-call-trainer/)
+**[german-call-trainer](https://github.com/Refgerty/german-call-trainer)** · [listen to a call](https://refgerty.github.io/german-call-trainer/) · [to a job interview](https://refgerty.github.io/german-call-trainer/interview.html)
 A voice agent that plays the other side of a German phone call, or of a job interview, and then
 tells you what to fix. The model proposes, code checks: a correction is only read out if two
 recognisers heard the same words. On calls it answers after 1.3 s (median, simulated phone line).
