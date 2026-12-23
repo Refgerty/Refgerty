@@ -3,9 +3,9 @@
 I run speech models and AI agents in production, and I build the checks around them.
 
 **[german-call-trainer](https://github.com/Refgerty/german-call-trainer)** · [listen to a call](https://refgerty.github.io/german-call-trainer/)
-A voice agent that plays the other side of a German phone call and then tells you what to fix.
-The model proposes, code checks: a correction is only read out if two recognisers heard the same
-words. Answers after 1.3 s (median) on a simulated phone line.
+A voice agent that plays the other side of a German phone call, or of a job interview, and then
+tells you what to fix. The model proposes, code checks: a correction is only read out if two
+recognisers heard the same words. On calls it answers after 1.3 s (median, simulated phone line).
 
 **[incident-swarm](https://github.com/Refgerty/incident-swarm)**
 AI agents find the cause of a server incident and fix it. Code checks every claim against the
