@@ -2,6 +2,11 @@
 
 I run speech models and AI agents in production, and I build the checks around them.
 
+**[german-call-trainer](https://github.com/Refgerty/german-call-trainer)** · [listen to a call](https://refgerty.github.io/german-call-trainer/)
+A voice agent that plays the other side of a German phone call and then tells you what to fix.
+The model proposes, code checks: a correction is only read out if two recognisers heard the same
+words. Answers after 1.3 s (median) on a simulated phone line.
+
 **[incident-swarm](https://github.com/Refgerty/incident-swarm)**
 AI agents find the cause of a server incident and fix it. Code checks every claim against the
 logs, the fix goes to a canary first, and a fix that doesn't help is rolled back. On 90 real
@@ -18,8 +23,10 @@ between chunks.
 **Contributions to other projects**
 - [Dreamshift, formerly Taskdesk](https://github.com/dreamshiftdev/dreamshift/pull/3164): the
   microphone stayed on if you cancelled dictation while it opened. Fix merged.
+- [LiveKit Agents](https://github.com/livekit/agents/pull/9457): German dates were read in two
+  pieces ("am 3. | Dezember") with a pause inside. Fix in review.
 - [Fly.io docs](https://github.com/superfly/docs/pull/2756): what an update does to a stopped
-  Machine, measured on real Machines. In review.
+  Machine, measured on real Machines. Approved.
 - [Langfuse](https://github.com/langfuse/langfuse/pull/22622): voice calls through LiveKit were
   priced too high. [Bug report](https://github.com/langfuse/langfuse/issues/22441) with a
   reproduction, fix in review.
@@ -29,4 +36,4 @@ between chunks.
 Until August 2026 I was the only engineer for a German-speaking voice agent on eleven machines:
 streaming ASR and TTS, rollouts with automatic rollback, monitoring.
 
-Leverkusen, Germany. Open to remote work. [LinkedIn](https://www.linkedin.com/in/dmytro-kravets-b27330332)
+Leverkusen, Germany. Open to remote work, as an employee or on contract. [LinkedIn](https://www.linkedin.com/in/dmytro-kravets-b27330332)
