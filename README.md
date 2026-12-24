@@ -15,6 +15,8 @@ prompt injections planted in the logs was followed.
 
 **[quoteguard](https://github.com/Refgerty/quoteguard)**
 Checks whether the quotes an LLM judge gives as evidence are really in the source. No model call.
+The same idea for data that a model reads from [invoices](https://github.com/Refgerty/quoteguard/tree/main/examples/invoices):
+on 60 new ones full of traps, none of 10,344 wrong values got through.
 
 **[streaming-voice-lab](https://github.com/Refgerty/streaming-voice-lab)**
 Measures and fixes the two things a caller hears in a voice agent: slow first audio and clicks
