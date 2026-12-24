@@ -23,10 +23,10 @@ between chunks.
 **Contributions to other projects**
 - [Dreamshift, formerly Taskdesk](https://github.com/dreamshiftdev/dreamshift/pull/3164): the
   microphone stayed on if you cancelled dictation while it opened. Fix merged.
+- [Fly.io docs](https://github.com/superfly/docs/pull/2756): what an update does to a stopped
+  Machine, measured on real Machines. Merged.
 - [LiveKit Agents](https://github.com/livekit/agents/pull/9457): German dates were read in two
   pieces ("am 3. | Dezember") with a pause inside. Fix in review.
-- [Fly.io docs](https://github.com/superfly/docs/pull/2756): what an update does to a stopped
-  Machine, measured on real Machines. Approved.
 - [Langfuse](https://github.com/langfuse/langfuse/pull/22622): voice calls through LiveKit were
   priced too high. [Bug report](https://github.com/langfuse/langfuse/issues/22441) with a
   reproduction, fix in review.
