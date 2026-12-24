@@ -6,6 +6,9 @@ I run speech models and AI agents in production, and I build the checks around t
 A voice agent that plays the other side of a German phone call, or of a job interview, and then
 tells you what to fix. The model proposes, code checks: a correction is only read out if two
 recognisers heard the same words. On calls it answers after 1.3 s (median, simulated phone line).
+A new version has to pass a [gate](https://github.com/Refgerty/german-call-trainer#may-a-new-version-answer-the-phone)
+first: 264 recordings of what patients say on the phone. It held one that was 0.34 s faster, because
+it took a pause for the end in 21 of 100 recordings, and not in 12.
 
 **[incident-swarm](https://github.com/Refgerty/incident-swarm)**
 AI agents find the cause of a server incident and fix it. Code checks every claim against the
